@@ -1,0 +1,5 @@
+TOEFL Audio Trainer 2027 — protótipo para revisão
+42 MP3 fornecidos, seis conjuntos de sete, ordenados pelo nome original.
+Abra index.html ou publique esta pasta como site estático na Vercel. O microfone exige HTTPS (ou localhost) e permissão do usuário. O progresso é local; não há login nem controle de acesso pago. Não há correção automática.
+Os campos transcricao, traducao e dica em exercicios.js estão vazios: preencha com conteúdo verificado e autorizado antes da comercialização. O modo atual utiliza autocorreção por comparação auditiva.
+Áudios de terceiros: confirme autorização comercial antes de publicar ou vender. Caso não tenha, substitua por áudios autorais.
